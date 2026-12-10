@@ -1,0 +1,13 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsStorage__accountName": "<function-host-storage-account-name>",
+    "IMAGING_STORAGE_BLOB_ENDPOINT": "https://<imaging-storage-account>.blob.core.windows.net/",
+    "COSMOS_ENDPOINT": "https://<cosmos-account>.documents.azure.com:443/",
+    "COSMOS_DATABASE_NAME": "MedicalImagingDB",
+    "COSMOS_CONTAINER_NAME": "DicomMetadata",
+    "MANAGED_IDENTITY_CLIENT_ID": "",
+    "ALLOWED_SOURCE_CONTAINERS": "raw-imaging"
+  }
+}

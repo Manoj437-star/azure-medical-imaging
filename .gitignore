@@ -1,0 +1,47 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+*.tfvars
+!terraform.tfvars.example
+tfplan
+*.tfplan
+crash.log
+crash.*.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Azure Functions local files
+functions/local.settings.json
+functions/.python_packages/
+functions/*.zip
+.funcignore
+
+# Local synthetic test fixtures
+test-fixtures/
+*.dcm
+
+# Secrets & Environment
+.env
+.env.*
+*.pem
+*.pfx
+*.key
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

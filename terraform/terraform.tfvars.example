@@ -1,0 +1,29 @@
+# Copy this file to terraform.tfvars (never commit terraform.tfvars to Git)
+# Or export ARM_SUBSCRIPTION_ID / TF_VAR_subscription_id in your shell.
+
+# subscription_id = "<your-azure-subscription-id>"
+
+project_name     = "medimg"
+environment      = "poc"
+primary_region   = "centralindia"
+secondary_region = "southindia"
+
+owner            = "l2-devops-team"
+cost_center      = "healthcare-imaging-poc"
+compliance_scope = "HIPAA-Aligned-POC-Synthetic"
+
+enable_ra_grs             = true
+worm_retention_days       = 2555
+worm_lock_policies                     = false
+legal_hold_tags                        = ["CASE2026POC"]
+enable_eventgrid_function_subscription = false # Flip to true after deploying functions/ zip package
+lifecycle_cool_days       = 180
+lifecycle_cold_days       = 540
+lifecycle_delete_days     = 2555
+shared_access_key_enabled = true
+network_default_action    = "Deny"
+allowed_ip_ranges         = [] # Supply your approved public IPv4/CIDR (e.g., ["x.x.x.x/32"]) for workstation data-plane uploads
+
+tags = {
+  Demonstration = "Enterprise-Blob-Lifecycle-WORM"
+}
